@@ -1,0 +1,6 @@
+contract_der_premium
+base_premium
+natcat_premium
+terrorism_premium
+eye_color
+hair_color
